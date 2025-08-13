@@ -1,0 +1,21 @@
+#ifndef STAR_H
+#define STAR_H
+
+#include "Surface.h" 
+#include "Constants.h"
+
+class Star
+{
+public:
+    Star()
+        : x(rand() % W), y(rand() % H), dx(0), dy(1), r(1)
+    {}
+    void move();
+    void draw(Surface &);
+    int x, y;
+    int dx, dy;
+    int r;
+private:
+};
+
+#endif
